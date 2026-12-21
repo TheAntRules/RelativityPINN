@@ -5,7 +5,7 @@ Physics-informed neural networks (PINNs) in PyTorch that recover exact solutions
 - **Schwarzschild** (non-rotating black hole): the main project, presented at the TJHSST tjSTAR research symposium with an accompanying paper.
 - **Kerr** (rotating black hole): an independent follow-up that extends the method to a 2D, five-component problem.
 
-Authors: Anant Krishna and Sujoge Dua, Quantum Information and Optics Research Lab (QLab), Thomas Jefferson High School for Science and Technology. The Kerr extension is by Anant Krishna.
+Authors: Anant Krishna and Sujoge Dua, Quantum Information and Optics Research Lab (QLab), Thomas Jefferson High School for Science and Technology. The Kerr extension is by me, Anant Krishna.
 
 ## Schwarzschild
 
